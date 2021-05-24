@@ -1,11 +1,1 @@
-All the cool people who have suggested something and made it into the mod!
-
-* --
-* --
-* --
-* --
-* --
-* --
-* --
-* --
-* --
+All the cool people who suggested something and made it into the mod!: 
